@@ -6,6 +6,14 @@ AIKE CRM Community is an open-source customer, project, quotation and payment wo
 
 > This is a community source release, not a hosted SaaS product. It includes no real customer data, production credentials or internal deployment configuration.
 
+## Case study / 案例文档
+
+How AIKE moved from industrial CAD/CAM and local software work to a multi-agent engineering workflow, and how these two community releases were prepared:
+
+- [English case study](docs/case-study/CASE-STUDY.md)
+- [中文案例](docs/case-study/CASE-STUDY.zh-CN.md)
+- [Six-month maintenance roadmap](docs/case-study/MAINTENANCE-ROADMAP.md)
+
 ## Features
 
 - **Customer management**: domestic customer records plus an overseas B2B pipeline with stages, duplicate checks, timeline events and merge audit.

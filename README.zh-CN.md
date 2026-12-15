@@ -6,6 +6,14 @@ AIKE CRM Community 是面向小型工程设计、制造与服务团队的客户�
 
 > 这是社区源码版本，不是托管 SaaS。仓库不包含真实客户数据、生产密钥、OAuth Token 或内部服务器配置。
 
+## 案例文档
+
+记录 AIKE 如何从工业 CAD/CAM 与本地软件研发走向多智能体工程，以及两个社区版本的整理与发布过程：
+
+- [English case study](docs/case-study/CASE-STUDY.md)
+- [中文案例](docs/case-study/CASE-STUDY.zh-CN.md)
+- [六个月维护计划](docs/case-study/MAINTENANCE-ROADMAP.md)
+
 ## 功能
 
 - **客户管理**：国内客户档案、海外 B2B 客户管线、阶段、重复检测、时间线与合并审计。
