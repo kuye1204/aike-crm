@@ -1,0 +1,14 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: aike-crm-demo-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: aike_demo_password
+      MYSQL_DATABASE: aike_crm_open_test
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./sql/00-create-database.sql:/docker-entrypoint-initdb.d/00-create-database.sql:ro
+      - ./sql/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ./sql/demo-data.sql:/docker-entrypoint-initdb.d/02-demo-data.sql:ro

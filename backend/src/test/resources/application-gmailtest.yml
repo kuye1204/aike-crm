@@ -1,0 +1,18 @@
+spring:
+  datasource:
+    url: ${TEST_DB_URL:jdbc:mysql://127.0.0.1:3306/aike_crm_open_test?useUnicode=true&characterEncoding=utf8&serverTimezone=UTC}
+    username: ${TEST_DB_USERNAME:root}
+    password: ${TEST_DB_PASSWORD:}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+app:
+  jwt:
+    secret: ${TEST_JWT_SECRET:open-source-test-secret-change-me-please-0123456789abcdef}
+    expiration-hours: 12
+crm:
+  schema:
+    resource-auto-init: false
+gmail:
+  mock: true
+  label-name: AIKE-B2B
+  frontend-url: ${GMAIL_FRONTEND_URL:http://localhost:5173/gmail}
+  token-key: ${GMAIL_TOKEN_KEY:}

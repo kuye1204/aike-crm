@@ -1,0 +1,40 @@
+name: Feature request
+description: Suggest a focused improvement to AIKE CRM Community
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What workflow is difficult today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Customers
+        - Projects / delivery
+        - Quotations
+        - Payments
+        - Users / roles
+        - Email integration
+        - Documentation / developer experience
+        - Other
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Contribution constraints
+      options:
+        - label: I will not include real customer data, tokens or credentials.
+          required: true
